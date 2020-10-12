@@ -5,5 +5,6 @@
 ### Documentación técnica de la aplicación
 
 ### Recursos Utilizados
+## [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
 
 
