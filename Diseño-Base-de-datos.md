@@ -1,9 +1,9 @@
-* Usuarios
+* Usuarios: almacena la información relevante a las cuentas y datos personales de los usuarios.
 
-* Empresas
+* Empresas: 
 
-* Establecimientos
+* Establecimientos: 
 
-* Perfil
+* Perfil: 
 
-* Ofertas
+* Ofertas: 
