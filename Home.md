@@ -2,7 +2,7 @@
 
 # [Manual de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario)
 
-# Documentación técnica de la aplicación
+# [Documentación técnica de la aplicación](https://github.com/Javierfs94/turismo-cordoba/wiki/Documentaci%C3%B3n-t%C3%A9cnica-de-la-aplicaci%C3%B3n)
 
 # [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
 
