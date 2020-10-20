@@ -17,6 +17,8 @@
 
 ## [Enlace a la web de MySQL](https://www.mysql.com/)
 
+### [Recursos analizados, pero no necesariamente implementados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
+
 
 
 
