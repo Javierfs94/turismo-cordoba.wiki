@@ -1,6 +1,6 @@
 * Usuarios: almacena la información relevante a las cuentas y datos personales de los usuarios.
 
-* Empresas: contiene la información de la empresa, como su valoración, nombre y quien es su gerente.
+* Empresas: contiene la información de la empresa, como su valoración, nombre y quién es su gerente.
 
 * Establecimientos: contiene la información del lugar donde la empresa desarrolla su actividad. 
 
