@@ -7,7 +7,7 @@
 
 ![bootstrap](https://www.troopsf.com/file/bootstrap-logo.png)
 
-### Para la estética de la página así como algunos elementos de funcionalidad(modales, formularios...) se ha usado bootstrap, un toolkit que agiliza la creación y estilo de los elementos de la página. Hemos decidido usar Bootstrap debido a su gran cantidad de componentes prediseñados y potentes complementos de javaScript. Esto añadido a la ingente cantidad de clases predefinidas que hacen apenas necesario el manejo del css hace el uso de Bootstrap casi obligatorio en cualquier aplicación actual.
+### Para la estética de la página así como algunos elementos de funcionalidad (modales, formularios...) se ha usado bootstrap, un toolkit que agiliza la creación y estilo de los elementos de la página. Hemos decidido usar Bootstrap debido a su gran cantidad de componentes prediseñados y potentes complementos de javaScript. Esto añadido a la ingente cantidad de clases predefinidas que hacen apenas necesario el manejo del css hace el uso de Bootstrap casi obligatorio en cualquier aplicación actual.
 ## [Enlace a la api de Bootstrap](https://getbootstrap.com/)
 
 # Sistema de almacenamiento
