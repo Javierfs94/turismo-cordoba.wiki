@@ -4,9 +4,10 @@
 
 # [Documentación técnica de la aplicación](https://github.com/Javierfs94/turismo-cordoba/wiki/Documentaci%C3%B3n-t%C3%A9cnica-de-la-aplicaci%C3%B3n)
 
+# [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
+
 # [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
 
-# [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
 
 
 
