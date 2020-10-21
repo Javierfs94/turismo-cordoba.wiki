@@ -6,4 +6,7 @@
 
 # [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
 
+# [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
+
+
 
