@@ -9,7 +9,7 @@ En caso de querer usar la aplicación como administrador de establecimientos(ger
 # Navegación
 ### Agregar cuando la página esté más completa
 
-#Manejo de la aplicación
+# Manejo de la aplicación
 
 ## Usuario Estándar
 
