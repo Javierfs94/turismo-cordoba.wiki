@@ -3,9 +3,8 @@ Para acceder a la aplicación web no es necesario nada más que acceso a interne
 En caso de querer usar la aplicación como administrador de establecimientos(gerente), su registro requerirá la validación de nuestro administrador para darle los permisos necesarios para el manejo de sus establecimientos y ofertas.
 
 # Registro de Usuarios y Empresas
-* ## Para los usuarios de tipo turista se podrán registrar en la aplicación.
-
-* ## Para las empresas, se registrarán mandando una solicitud al administrador, y este los validará.
+## Para los usuarios de tipo turista se podrán registrar en la aplicación.
+## Para las empresas, se registrarán mandando una solicitud al administrador, y este los validará.
 
 # Navegación
 ### Agregar cuando la página esté más completa
