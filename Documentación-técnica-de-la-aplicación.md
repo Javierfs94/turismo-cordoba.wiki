@@ -14,8 +14,6 @@
 
 <img src="https://embed.creately.com/zwPfbR1Nr3y?type=svg">
 
-<img src="https://embed.creately.com/zwPfbR1Nr3y?type=svg">
-
 
 
 # Modelo Vista Controlador (MVC)
