@@ -1,14 +1,16 @@
 # Diseño Base de datos
 
-* Usuarios: almacena la información relevante a las cuentas y datos personales de los usuarios.
+* usuarios: almacena la información relevante a las cuentas y datos personales de los usuarios.
 
-* Empresas: contiene la información de la empresa, como su valoración, nombre y quién es su gerente.
+* empresas: contiene la información de la empresa, como su valoración, nombre y quién es su gerente.
 
-* Establecimientos: contiene la información del lugar donde la empresa desarrolla su actividad. 
+* establecimientos: contiene la información del lugar donde la empresa desarrolla su actividad. 
 
-* Perfil: contiene la información de la experiencia y nivel del usuario cliente.
+* establecimientos_tiene_dependientes: contiene la información del lugar donde la empresa desarrolla su actividad. 
 
-* Ofertas: contiene la información de las ofertas y sorteos publicadas por las empresas.
+* perfil: contiene la información de la experiencia y nivel del usuario cliente.
+
+* ofertas: contiene la información de las ofertas y sorteos publicadas por las empresas.
 
 <img src="https://embed.creately.com/zwPfbR1Nr3y?type=svg">
 
