@@ -11,6 +11,6 @@
 # [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
 
 
-##[Descarga el proyecto comprimido](https://github.com/Javierfs94/turismo-cordoba/archive/master.zip)
+## [Descarga el proyecto comprimido](https://github.com/Javierfs94/turismo-cordoba/archive/master.zip)
 
-##[Descarga de la documentación del proyecto](https://github.com/Javierfs94/turismo-cordoba/blob/master/Documentacion%20Proyecto.odt)
+## [Descarga de la documentación del proyecto](https://github.com/Javierfs94/turismo-cordoba/blob/master/Documentacion%20Proyecto.odt)
