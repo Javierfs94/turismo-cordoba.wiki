@@ -61,7 +61,5 @@ En esta pantalla podremos ver todas las ofertas, podremos editarlas y borrarlas,
 Esta pantalla muestra todos los establecimientos y podremos modificar sus datos,  borrarlos y recuperar los borrados por los gerentes.
 
 ### Solicitudes
-Es este apartado nos aparecerán las empresas que quieren afiliarse que todavía no han sido aprobadas, y podremos aceptar su solicitud.
+En este apartado nos aparecerán las empresas que quieren afiliarse que todavía no han sido aprobadas, y podremos aceptar su solicitud.
 
-
-* imágenes de un estado de desarrollo, pueden variar ligeramente con el producto final*
