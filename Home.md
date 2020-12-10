@@ -1,8 +1,17 @@
-## Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los documentos que explican el manejo y funcionamiento de la aplicación.
+# Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los documentos que explican el manejo y funcionamiento de la aplicación.
+* ### [Usuarios](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario)
+* [Tipos de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#tipos-de-usuario)
+* [Registro de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-usuario)
+* [Registro de Empresa](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-empresa)
+* [Administrar Contraseña](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#administrar-contraseña)
 
-# [Manual de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario)
+* ### [Ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas)
+* [Ofertas para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#ofertas-para-turistas)
+* [Creación de ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#creacion-de-ofertas)
 
-# [Documentación técnica de la aplicación](https://github.com/Javierfs94/turismo-cordoba/wiki/Documentaci%C3%B3n-t%C3%A9cnica-de-la-aplicaci%C3%B3n)
+* ### [Establecimientos](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos)
+* [Establecimientos para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#ofertas-para-turistas)
+* [Creación de establecimientos ](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#creacion-de-ofertas)
 
 # [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
 
