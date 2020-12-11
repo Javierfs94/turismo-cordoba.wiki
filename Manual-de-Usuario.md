@@ -1,7 +1,3 @@
-# Proceso de Instalación
-Para acceder a la aplicación web no es necesario nada más que acceso a internet y un buscador(Chrome, Firefox, Opera...). Para entrar simplemente entre en "url del host", e inicie sesión con su usuario y contraseña, sino posee uno, proceda a crearse una mediante el registro.
-En caso de querer usar la aplicación como administrador de establecimientos(gerente), su registro requerirá la validación de nuestro administrador para darle los permisos necesarios para el manejo de sus establecimientos y ofertas.
-
 La aplicación web consta de un apartado home, este apartado es lo primero que ve un nuevo usuario al acceder a la aplicación, desde aquí podemos acceder al inicio de sesión,  al registro o presentar la solicitud para añadir nuestra empresa a la web.
 El inicio de sesión es como cualquier otro, introduces tu email y tu contraseña y entras en la aplicación.
 En el registro, aparte del email y la contraseña, también deberemos indicar nuestro nombre y apellidos así como el nombre de usuario que queramos. Una vez realizado el registrado ya podrás acceder mediante el inicio de sesión.
