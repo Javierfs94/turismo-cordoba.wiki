@@ -1,25 +1,25 @@
 # Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los documentos que explican el manejo y funcionamiento de la aplicación.
+* ### [Antes de empezar](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar)
+  * [Proceso de Instalación](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar)
+  * [Requisitos](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar#requisitos)
+
 * ### [Usuarios](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario)
-* [Tipos de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#tipos-de-usuario)
-* [Registro de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-usuario)
-* [Registro de Empresa](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-empresa)
-* [Administrar Contraseña](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#administrar-contraseña)
+  * [Tipos de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#tipos-de-usuario)
+  * [Registro de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-usuario)
+  * [Registro de Empresa](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-empresa)
+  * [Administrar Datos y Contraseña](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#administrar-datos-y-contraseña)
 
 * ### [Ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas)
-* [Ofertas para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#ofertas-para-turistas)
-* [Creación de ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#creacion-de-ofertas)
+  * [Ofertas para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas#ofertas-para-turistas)
+  * [Manejo de ofertas para gerentes](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas#manejo-de-ofertas-para-gerentes)
+  * [Canjeo de ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas#canjeo-de-ofertas)
 
 * ### [Establecimientos](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos)
-* [Establecimientos para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#ofertas-para-turistas)
-* [Creación de establecimientos ](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#creacion-de-ofertas)
+  * [Establecimientos para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos#establecimientos-para-turistas)
+  * [Manejo de establecimientos para gerentes](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos#manejo-de-establecimientos-para-gerentes)
 
 # [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
 
 # [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
 
 # [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
-
-
-## [Descarga el proyecto comprimido](https://github.com/Javierfs94/turismo-cordoba/archive/master.zip)
-
-## [Descarga de la documentación del proyecto](https://github.com/Javierfs94/turismo-cordoba/raw/master/Documentacion%20Proyecto.odt)
