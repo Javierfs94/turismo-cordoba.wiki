@@ -26,6 +26,14 @@ Todos estos puntos han hecho que la elección de framework se decantara hacia Co
 Bootstrap es un framework dedicado a front-end, gratuito para un desarrollo web más rápido y sencillo, incluye plantillas de diseño basadas en HTML y CSS para tipografía, formularios, botones, tablas, navegación, modales, carruseles de imágenes y muchos otros, así como complementos de JavaScript opcionales.
 Bootstrap también le brinda la capacidad de crear fácilmente diseños responsives, es decir que se adaptan a la pantalla que esté usando el usuario, por ejemplo si el usuario usa un smartphone, la barra de navegación se transformará en un menú desplegable, ya que el espacio de la pantalla es menor que en un portatíl o monitor convencional.
 
+### ¿Porqué se decidió usar Bootstrap?
+Su facilidad de uso, cualquier persona con conocimientos de Html y Css puede empezar a usar Bootstrap.
+
+* Sus **características responsive**, al implementar un sitio web, un diseño responsive es de vital importancia, Bootstrap nos proporciona las herramientas necesarias para crear una  aplicación web responsive y que sigue los estándares de calidad de hoy en día. 
+* La **aproximación mobilefirst** que posee, en Bootstrap, los estilos mobile-first, esto quiere decir que primero se estructura pensando en la versión móvil que será la que menor cantidad de pantalla tendrá, esto permite que nunca se pierda información con el diseño, ya que siempre se puede mostrar más información en pantallas de mayor tamaño.
+* Su **compatibilidad** con varios navegadores, Bootstrap en su versión 4 es compatible con la inmensa mayoría de los navegadores del mercado, a excepción de InternetExplorer en sus versiones 9 e inferiores. Esto es vital para que la práctica totalidad de los usuarios puedan acceder a nuestra aplicación web sin problemas.
+
+La opción que optamos para usar Bootstrap 4 fue mediante CDN(Content Delivery Network), esto nos permite eliminar peso al proyecto, ya que no está físicamente en el proyecto, sino que se descarga de MaxCDN al visitar la aplicación, además, muchos usuarios ya tienen Bootstrap 4 descargado de acceder a otras páginas web, lo que hace la carga más rápida.   
 
 ## [Enlace a la api de Bootstrap](https://getbootstrap.com/)
 
