@@ -18,8 +18,11 @@
   * [Establecimientos para turistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos#establecimientos-para-turistas)
   * [Manejo de establecimientos para gerentes](https://github.com/Javierfs94/turismo-cordoba/wiki/Establecimientos#manejo-de-establecimientos-para-gerentes)
 
-# [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
+* ### [Herramientas y recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados)
+  * [CodeIgniter](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados#codeIgniter)
+  * [Bootstrap](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados#bootstrap)
+  * [Sistema de almacenamiento](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados#bootstrap)
 
-# [Lista de los recursos usados](https://github.com/Javierfs94/turismo-cordoba/wiki/Recursos-Utilizados)
+* ### [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
 
-# [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
+* ### [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
