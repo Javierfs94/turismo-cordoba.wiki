@@ -1,7 +1,7 @@
 # Metodología de desarrollo
 
 La aplicación esta diseñada siguiendo la arquitectura modelo-vista-controlador, es decir, los elementos de la vista dependen del controlador, que a su vez llama al modelo para que este realice las consultas y devuelva los datos de la base de datos.
-![Esquema modelo-vista-controlador](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/)
+![Esquema modelo-vista-controlador](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/mvc.PNG)
 * ### Estructura del proyecto
 El proyecto ha sido organizado por rol de usuario, por ejemplo, las vistas que se mostraran a cada usuario son independientes la una de la otra, esto aparte de darnos mayor personalización asegura la web contra posibles fallos ya que si por ejemplo fallara la vista de los dependientes, todos los demás usuarios podrían seguir usando la aplicación sin problemas mientras se soluciona el fallo.
 
