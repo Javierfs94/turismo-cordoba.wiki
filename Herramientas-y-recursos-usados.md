@@ -46,6 +46,13 @@ Para la persistencia de datos se consideró el uso de Firebase, una base de dato
 
 [Recursos analizados, pero no necesariamente implementados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
 
+Otras herramientas usadas
+* ​** VisualStudio code** como herramienta de codificación.
+* **FontAwesome** para el uso de sus iconos en varias partes de la aplicación web.
+* **Trello** para organizar el trabajo y coordinarnos.
+* **GitHub**, para la creación de la wiki del proyecto así como el repositorio del código.
+* **LibreOffice** para la redacción de la documentación.
+* **XAMPP** para manejar la base de datos MySql, instalar PHP y Apache.
 
 
 
