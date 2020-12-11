@@ -1,3 +1,7 @@
+# Diseño de la base de datos
+A la hora de plantear el proyecto, la base de datos sufrió muchos cambios, pero al final logramos trazar un esquema que nos permitió el desarrollo del proyecto, esto no quiere decir que no cambie si en un futuro se encuentran nuevas necesidades o mejoras.
+![Diseño de la base de datos](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/Dise%C3%B1oBd.PNG)
+
 # Metodología de desarrollo
 
 La aplicación esta diseñada siguiendo la arquitectura modelo-vista-controlador, es decir, los elementos de la vista dependen del controlador, que a su vez llama al modelo para que este realice las consultas y devuelva los datos de la base de datos.
@@ -21,6 +25,3 @@ Esta es la capa que estará en contacto con los usuarios finales de la aplicaci�
 * ### Controlador
 Es el encargado de coordinar los datos del modelo con lo mostrado en la vista, en este ejemplo vemos como asigna a la variable Oferta, mediante la nomenclatura propia de CodeIgniter, los datos que nos devuelve el modelo en la función comprobarFechasOfertas(), estos datos será luego procesados en la vista como se ha visto anteriormente. Pero los controladores no solo sirve para pasar los datos, como podemos ver la función canjear comprueba que de todos los campos que se envían, a la función sumar_puntos() no les llegue el de tipo email, evitando así posibles fallos y controlando el envío de datos.
 ![Controlador](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/controlador.PNG)
-# Diseño de la base de datos
-A la hora de plantear el proyecto, la base de datos sufrió muchos cambios, pero al final logramos trazar un esquema que nos permitió el desarrollo del proyecto, esto no quiere decir que no cambie si en un futuro se encuentran nuevas necesidades o mejoras.
-![Diseño de la base de datos](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/Dise%C3%B1oBd.PNG)
