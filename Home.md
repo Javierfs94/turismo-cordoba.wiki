@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los documentos que explican el manejo y funcionamiento de la aplicación.
+Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los documentos que explican el manejo y funcionamiento de la aplicación.
 * ### [Antes de empezar](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar)
   * [Proceso de Instalación](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar)
   * [Requisitos](https://github.com/Javierfs94/turismo-cordoba/wiki/Antes-de-empezar#requisitos)
@@ -23,6 +23,7 @@
   * [Bootstrap](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados#bootstrap)
   * [Sistema de almacenamiento](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-y-recursos-usados#bootstrap)
 
-* ### [Diseño de las vistas](https://github.com/Javierfs94/turismo-cordoba/wiki/Dise%C3%B1o-de-las-vistas)
+* ### [Desarrollo de la aplicación]()
+  * [Metodología de desarrollo](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n#metodologia-de-desarrollo)
 
 * ### [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
