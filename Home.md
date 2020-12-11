@@ -6,7 +6,7 @@
 * ### [Usuarios](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario)
   * [Tipos de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#tipos-de-usuario)
   * [Registro de Usuario](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-usuario)
-  * [Registro de Empresa](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-empresa)
+  * [Registro de Empresa](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#registro-de-empresas)
   * [Administrar Datos y Contraseña](https://github.com/Javierfs94/turismo-cordoba/wiki/Manual-de-Usuario#administrar-datos-y-contraseña)
 
 * ### [Ofertas](https://github.com/Javierfs94/turismo-cordoba/wiki/Ofertas)
