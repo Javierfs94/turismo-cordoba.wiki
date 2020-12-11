@@ -40,11 +40,11 @@ La opción que optamos para usar Bootstrap 4 fue mediante CDN(Content Delivery N
 # Sistema de almacenamiento
 ![MySQL](https://images.squarespace-cdn.com/content/v1/5a85f971010027c3e21d0f0d/1519327648321-2CTHKIYC7WW08GNTE02F/ke17ZwdGBToddI8pDm48kHhlTY0to_qtyxq77jLiHTtZw-zPPgdn4jUwVcJE1ZvWhcwhEtWJXoshNdA9f1qD7T-j82ScS_xjTqFYGqFrT72qZ_E0ELtHpOZiWcSG1QwIMeEVreGuQ8F95X5MZTW1Jw/mysqlLogo.png)
 
-### Para la persistencia de datos se consideró el uso de Firebase, una base de datos de Google que ofrece respuestas inmediatas y una fácil creación e inserción de tablas, además de una automatización del registro de usuarios. Sin embargo, su versión gratuita cuenta con un límite en la cantidad de consultas a la base de datos por día, haciendo el uso de esta imposible en un post-producción. Al final la opción escogida fue MySQL, por su rápido procesamiento, fiabilidad, facilidad de uso y flexibilidad .
+Para la persistencia de datos se consideró el uso de Firebase, una base de datos de Google que ofrece respuestas inmediatas y una fácil creación e inserción de tablas, además de una automatización del registro de usuarios. Sin embargo, su versión gratuita cuenta con un límite en la cantidad de consultas a la base de datos por día, haciendo el uso de esta imposible en un post-producción. Al final la opción escogida fue MySQL, por su rápido procesamiento, fiabilidad, facilidad de uso y flexibilidad .
 
-## [Enlace a la web de MySQL](https://www.mysql.com/)
+### [Enlace a la web de MySQL](https://www.mysql.com/)
 
-### [Recursos analizados, pero no necesariamente implementados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
+[Recursos analizados, pero no necesariamente implementados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
 
 
 
