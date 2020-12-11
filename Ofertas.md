@@ -15,7 +15,7 @@ Aquí podrán ver todas las ofertas de su empresa, activarlas o desactivarlas co
 ### Creación de Ofertas
 Para crear nuevas ofertas, deberemos de pulsar el botón + en azul, esto nos abrirá un formulario con los datos a rellenar, la descripción de la oferta, el nivel mínimo para poder acceder a ella, la cantidad de puntos que proporcionará, sus fechas de inicio y fin, así como el tipo de oferta y si estará activa nada más ser creada o no.
 ### Edición de Ofertas
-Para editar las ofertas, debemos pulsar el botón con el lápiz de la oferta que queramos editar, esto abrirá un formulario similar al de creación, pero con los datos de nuestras ofertas, si cambiamos cualquiera de estos campos y guardamos, la oferta quedará modificada.
+Para editar las ofertas, debemos pulsar el botón con el lápiz de la oferta que queramos editar, esto abrirá un formulario similar al de creación, pero con los datos de nuestra oferta, si cambiamos cualquiera de estos campos y guardamos, la oferta quedará modificada.
 ### Eliminación de Ofertas
 Para borrar la oferta simplemente pulsamos el botón de la papelera y será borrada de inmediato, pero no te preocupes, si necesita recuperar cualquier oferta borrada puede ponerse en contacto con un administrador, el cual podrá recuperarla por usted.
 # Canjeo de ofertas
