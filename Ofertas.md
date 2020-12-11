@@ -1,7 +1,8 @@
+Las ofertas son promociones, descuentos, o cualquier tipo de incentivo que una empresa ofrezca en sus establecimientos para que los usuarios turistas las puedan canjear.
 # Ofertas para turistas
 En esta pantalla podremos ver todas las ofertas que están disponibles para los usuarios de nuestro nivel y que se encuentren activas.
 ### Visionado de Ofertas
-Al ver la tarjeta de una oferta, podremos ver:
+Al mirar la tarjeta de una oferta, podremos ver:
 * **La empresa** a la que pertenecen, así sabremos en que establecimientos pueden ser canjeadas.
 * **El tipo**, justo debajo de la empresa aunque también podemos fijarnos en su color.
 * **El código** de canjeo, este será el código que deberemos de decir al dependiente a cuando vayamos a canjear una oferta.
