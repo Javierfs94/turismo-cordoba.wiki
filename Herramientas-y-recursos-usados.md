@@ -1,13 +1,32 @@
-# Codificación
+# CodeIgniter
 
 ![codeIgniter](https://cdn.iconscout.com/icon/free/png-256/codeigniter-1863553-1579761.png)
-### A la hora de crear la aplicación se han usado varios framework, el principal ha sido CodeIgniter en su versión 3 que es la más estable así como la que cuenta con una mayor documentación y mantenimiento. Hemos decidido usar CodeIgniter debido a que es un poderoso pero a la vez ligero, y está especialmente diseñado para crear aplicaciones web como es nuestro caso. 
 
-## [Enlace a la api de CodeIgniter](https://codeigniter.com/)
+CodeIgniter es un framework desarrollado en Php  para la creación de cualquier tipo de aplicación web bajo Php. Es de código libre y de libre de uso para cualquier aplicación.
 
+Además, Codeigniter contiene una serie de librerías que sirven para el desarrollo de aplicaciones web e implementa el proceso de desarrollo llamado Modelo Vista Controlador (MVC), que es un estándar de programación de aplicaciones, utilizado tanto para hacer sitios web como programas tradicionales. 
+
+### ¿Porqué se decidió usar CodeIgniter sobre otras herramientas?
+Las características que nos hicieron usar CodeIgniter para este proyecto fueron:
+* Su **facilidad de instalación**, para instalarlo no se necesita acceso a líneas de comandos, simplemente tendremos que modificar editar un archivo para el acceso a la base de datos. En este aspecto, otros framework como Spring requerían el uso de Eclipse entre tras instalaciones que dificultan una correcta instalación.
+
+* La **flexibilidad**, al ser un framework menos rígido, aunque sigue definiendo reglas  y maneras de trabajar específicas, son más recomendaciones a seguir que permiten adaptar este framework a nuestras necesidades, esto ayuda a que su curva de aprendizaje sea más sencilla al principio, y, al empezar de cero en este framework, esto era de vital importancia.
+
+* **Ligereza.** El núcleo de CodeIgniter es muy ligero, lo que permite que el servidor no se sobrecargue interpretando o ejecutando grandes porciones de código. La mayoría de los módulos o clases que ofrece se pueden cargar de manera opcional, sólo cuando se van a utilizar, como no sabíamos la capacidad del servidor que se nos iba a proporcionar, esta cualidad era muy importante para que no se ralentizara la ejecución de la aplicación web de cara a los usuarios.
+
+* Su **documentación tutorizada**, al igual que la flexibilidad ayuda a la hora de aprender a usar este framework, la documentación de CodeIgniter es fácil de seguir y de asimilar, porque está escrita en modo de tutorial, que para iniciarnos sin duda se agradece mucho.
+Todos estos puntos han hecho que la elección de framework se decantara hacia CodeIgniter.
+
+### [Enlace a la api de CodeIgniter](https://codeigniter.com/)
+
+
+# Bootstrap
 ![bootstrap](https://www.troopsf.com/file/bootstrap-logo.png)
 
-### Para la estética de la página así como algunos elementos de funcionalidad (modales, formularios...) se ha usado bootstrap, un toolkit que agiliza la creación y estilo de los elementos de la página. Hemos decidido usar Bootstrap debido a su gran cantidad de componentes prediseñados y potentes complementos de javaScript. Esto añadido a la ingente cantidad de clases predefinidas que hacen apenas necesario el manejo del css hace el uso de Bootstrap casi obligatorio en cualquier aplicación actual.
+Bootstrap es un framework dedicado a front-end, gratuito para un desarrollo web más rápido y sencillo, incluye plantillas de diseño basadas en HTML y CSS para tipografía, formularios, botones, tablas, navegación, modales, carruseles de imágenes y muchos otros, así como complementos de JavaScript opcionales.
+Bootstrap también le brinda la capacidad de crear fácilmente diseños responsives, es decir que se adaptan a la pantalla que esté usando el usuario, por ejemplo si el usuario usa un smartphone, la barra de navegación se transformará en un menú desplegable, ya que el espacio de la pantalla es menor que en un portatíl o monitor convencional.
+
+
 ## [Enlace a la api de Bootstrap](https://getbootstrap.com/)
 
 # Sistema de almacenamiento
