@@ -25,5 +25,6 @@ Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los docume
 
 * ### [Desarrollo de la aplicación]()
   * [Metodología de desarrollo](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n#metodologia-de-desarrollo)
+  * [Diseño de la base de datos](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n#diseño-de-la-base-de-datos)
 
 * ### [Herramientas Externas y Recursos Investigados](https://github.com/Javierfs94/turismo-cordoba/wiki/Herramientas-Externas-y-Recursos-Investigados)
