@@ -22,7 +22,7 @@ En el registro, si solo queremos ser usuarios turistas, aparte del email y la co
 
 # Registro de Empresas
 Para registrar una empresa también habrá que rellenar un formulario, esta vez con el nombre de la empresa, así como el primer establecimiento, la dirección del establecimiento y los datos del usuario gerente que tendrá permiso para crear y modificar estos establecimientos y las ofertas de dicha empresa. Una vez realizada la solicitud, se requiere de la aprobación por parte de un administrador para poder acceder a la funcionalidad de la aplicación web.
-![Registro de Usuarios](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/registro_empresas.PNG)
+![Registro de Empresas](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/registro_empresa.PNG)
 
 # Administrar Datos y Contraseña
 Para poder ver nuestros datos personales, editarlos y modificar nuestra contraseña debemos acceder mediante el menú de usuario desplegable o desde nuestro perfil, donde además, si somos usuarios turistas, tendremos la información tanto de nuestro nivel actual, como de la experiencia necesaria para subir de nivel.
