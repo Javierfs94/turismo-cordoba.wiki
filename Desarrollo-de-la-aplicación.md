@@ -2,7 +2,7 @@
 A la hora de plantear el proyecto, la base de datos sufrió muchos cambios, pero al final logramos trazar un esquema que nos permitió el desarrollo del proyecto, esto no quiere decir que no cambie si en un futuro se encuentran nuevas necesidades o mejoras.
 ![Diseño de la base de datos](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/Dise%C3%B1oBd.PNG)
 
-# Metodología de desarrollo
+# Desarrollo
 
 La aplicación esta diseñada siguiendo la arquitectura modelo-vista-controlador, es decir, los elementos de la vista dependen del controlador, que a su vez llama al modelo para que este realice las consultas y devuelva los datos de la base de datos.
 ![Esquema modelo-vista-controlador](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/mvc.png)
