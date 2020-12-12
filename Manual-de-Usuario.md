@@ -26,3 +26,5 @@ Para registrar una empresa también habrá que rellenar un formulario, esta vez 
 
 # Administrar Datos y Contraseña
 Para poder ver nuestros datos personales, editarlos y modificar nuestra contraseña debemos acceder mediante el menú de usuario desplegable o desde nuestro perfil, donde además, si somos usuarios turistas, tendremos la información tanto de nuestro nivel actual, como de la experiencia necesaria para subir de nivel.
+
+![perfil](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/perfil.PNG)
