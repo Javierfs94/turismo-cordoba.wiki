@@ -22,3 +22,5 @@ Aquí podrán ver todos los establecimientos de su empresa, abrirlos o cerrarlos
 Para crear nuevos establecimientos, deberemos de pulsar el botón + en azul, esto nos abrirá un formulario con los datos a rellenar, el nombre del establecimiento, su dirección y tipo, y si está actualmente abierto o cerrado. Adicionalmente podremos añadir una imagen del mismo para facilitar su distinción por parte de los usuarios turistas, aunque si no queremos, se le asignará una por defecto.
 ### Edición de Establecimientos
 Para editar los establecimientos, debemos pulsar el botón con el lápiz del establecimiento que queramos editar, esto abrirá un formulario similar al de creación, pero con los datos de nuestro establecimiento, si cambiamos cualquiera de estos campos y guardamos, los datos deberían de quedar reflejados.
+
+![Establecimientos de los gerentes](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/establecimientos_gerente.PNG)
