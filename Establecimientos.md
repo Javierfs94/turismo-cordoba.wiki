@@ -8,8 +8,14 @@ Al mirar la tarjeta de un establecimiento, podremos ver:
 * **El nombre** del establecimiento en sí.
 * **El tipo**, justo debajo de la empresa aunque también podemos fijarnos en su color.
 * **Su dirección** física del establecimiento, que se podrá visitar para canjear las ofertas.
+
+![Establecimiento](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/establecimiento.PNG)
+
 ### Filtrado de Establecimientos
 Para poder filtrar las establecimientos solo debemos pulsar el botón con su tipo, la bola de bolos para ocio, la hamburguesa para restauración y el arco para cultura. Además, si queremos ver todas los establecimientos independientemente de su tipo con pulsar el botón con la casa, tendremos acceso a todos los establecimientos abiertos.
+
+![Filtro](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/filtro.PNG)
+
 # Manejo de establecimientos para gerentes
 Aquí podrán ver todos los establecimientos de su empresa, abrirlos o cerrarlos con el botón de la llave inglesa y editarlos con el botón del lápiz. También podrán crear nuevos establecimientos con el más o borrar los que ya no nos interesen con la papelera. 
 ### Creación de Establecimientos
