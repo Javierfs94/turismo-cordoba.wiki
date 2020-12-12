@@ -10,6 +10,8 @@ Al mirar la tarjeta de una oferta, podremos ver:
 * **Los puntos** que se sumaran a nuestro perfil cuando canjeemos la oferta.
 ### Filtrado de Ofertas
 Para poder filtrar las ofertas solo debemos pulsar el botón con su tipo, la bola de bolos para ocio, la hamburguesa para restauración y el arco para cultura. Además, si queremos ver todas las ofertas independientemente de su tipo con pulsar el botón con la casa, tendremos acceso a todas las ofertas activas.
+![Filtro](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/filtro.PNG)
+
 # Manejo de ofertas para gerentes
 Aquí podrán ver todas las ofertas de su empresa, activarlas o desactivarlas con el botón de la llave inglesa y editarlas con el botón del lápiz. También podrán crear nuevas ofertas con el más o borrar las que ya no nos interesen con la papelera. 
 ### Creación de Ofertas
@@ -22,3 +24,4 @@ Para borrar la oferta simplemente pulsamos el botón de la papelera y será borr
 A la hora de canjear una oferta en uno de los establecimientos asociados, usted como turista solo deberá decirle al dependiente del establecimientos el correo con el que se ha registrado en la web así como el código numérico de la oferta que desea canjear.
 
 Por su parte, el dependiente simplemente tendrá que rellenar un formulario con el correo proporcionado y escoger la oferta de entre todas las que posee su empresa.
+![Canjeo](https://github.com/Javierfs94/turismo-cordoba/blob/master/imagenes_wiki/canjeo.PNG)
