@@ -26,3 +26,6 @@ Bienvenido a la Wiki de Turismo Córdoba, aquí encontraras enlaces a los docume
 * ### [Desarrollo de la aplicación](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n)
   * [Diseño de la base de datos](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n#diseño-de-la-base-de-datos)
   * [Metodología de desarrollo](https://github.com/Javierfs94/turismo-cordoba/wiki/Desarrollo-de-la-aplicaci%C3%B3n#metodologia-de-desarrollo)
+
+* [Objetivos a cumplir durante el desarrollo](https://github.com/Javierfs94/turismo-cordoba/wiki/Objetivos-de-desarrollo)
+* [Problemas encontrados y posibles mejoras](https://github.com/Javierfs94/turismo-cordoba/wiki/Problemas-encontrados-y-posibles-mejoras)
